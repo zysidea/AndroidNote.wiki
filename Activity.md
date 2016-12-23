@@ -20,9 +20,9 @@ onNewIntent()在onRestart()之前调用
 * 用户退出当前Activity
 
 ### 启动模式
-* standard: 默认的模式，每次打开一个Activity都会创建一个实例
-* singleTop: 如果要打开的Activity在Task栈顶，不会创建新的实例，会调用`onNewIntent`
-* singleTask: 如果在Task中有要打开的Activity,则会清空在该Activity纸上的所有实例，并且调用`onNewIntent`
+* Standard: 默认的模式，每次打开一个Activity都会创建一个实例
+* SingleTop: 如果要打开的Activity在Task栈顶，不会创建新的实例，会调用`onNewIntent`
+* SingleTask: 如果在Task中有要打开的Activity,则会清空在该Activity纸上的所有实例，并且调用`onNewIntent`
  * 如果是同一个应用启动singTask的Activity不会新开启一个Task栈，并且在栈顶
  * 如果不在同一个应用中
     * 如果Activity未启动过，刚Activity会位于栈底，是根元素，会启动新的task
@@ -30,6 +30,6 @@ onNewIntent()在onRestart()之前调用
 
 <img src="http://ofcnzxaa4.bkt.clouddn.com/Github_singletask.png" width="800px" height="400px"/>
 
-* singleInstance: 与singleTask相同，只是系统不会将任何其他 Activity 启动到包含实例的任务中,该 Activity 始终是其任务唯一仅有的成员；由此 Activity启动的任何Activity均在单独的任务中打开。
+* SingleInstance: 与singleTask相同，只是系统不会将任何其他 Activity 启动到包含实例的任务中,该 Activity 始终是其任务唯一仅有的成员；由此 Activity启动的任何Activity均在单独的任务中打开。
 
 
