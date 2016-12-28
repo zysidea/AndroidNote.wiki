@@ -1,6 +1,6 @@
-Android总结
+笔记
 
-### 知识点
+### Android笔记
 
 [Activity](https://github.com/zysidea/AndroidNote/wiki/Activity)
 
