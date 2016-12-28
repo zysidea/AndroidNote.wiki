@@ -12,6 +12,8 @@ Android总结
  * [ArrayList](https://github.com/zysidea/AndroidNote/wiki/ArrayList)
 * 链表
  * [LinkedList](https://github.com/zysidea/AndroidNote/wiki/LinkedList)
+* 对比
+ * [ArrayList和LinkedList](https://github.com/zysidea/AndroidNote/wiki/LinkedList%E5%92%8CArrayList%E6%AF%94%E8%BE%83)
 
 ### 计算机网络
 ### 工具
