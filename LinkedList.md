@@ -1,1 +1,0 @@
-[LinkedList维基百科](https://zh.wikipedia.org/wiki/%E9%93%BE%E8%A1%A8#.E5.8E.86.E5.8F.B2)
