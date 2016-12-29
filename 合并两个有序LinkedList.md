@@ -1,25 +1,22 @@
 #### 递归实现
-```c++
-struct Node  
-{  
- Node* next;  
- int value;  
-};  
-Node* Merge(Node* head1, Node* head2)  
-{  
-    Node* res;  
-    if(head1 == NULL) return head2;  
-    if(head2 == NULL) return head1;  
-    if(head1->value < head2->value)  
-    {  
-        res = head1;  
-        res->next = Merge(head1->next, head2);  
-    }  
-    else  
-    {  
-        res = head2;  
-        res->next = Merge(head1, head2->next);  
-    }  
-    return res;  
-} 
+```java
+    private static Link merge(Link link1,Link link2){
+
+        Link link = null;
+        if (link1==null) {
+            return link2;
+        }
+        if(link2==null){
+            return link1;
+        }
+        if(link1.data<link2.data){
+            link=link1;
+            link.next=merge(link1.next,link2);
+        }else {
+            link=link2;
+            link.next=merge(link1,link2.next);
+        }
+
+        return link;
+    }
 ```
