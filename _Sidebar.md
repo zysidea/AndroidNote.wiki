@@ -16,7 +16,8 @@
 * 树
  * [二叉树](https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%8F%89%E6%A0%91)
  * [求二叉树的深度](https://github.com/zysidea/AndroidNote/wiki/%E6%B1%82%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E6%B7%B1%E5%BA%A6)
-* 列表
+* 队列
+* Hash
 * 对比
  * [ArrayList和LinkedList](https://github.com/zysidea/AndroidNote/wiki/LinkedList%E5%92%8CArrayList%E6%AF%94%E8%BE%83)
 
