@@ -1,3 +1,20 @@
+```java
+ private static class Link {
+
+        public Link() {
+        }
+
+        public Link(int data, Link next) {
+            this.data = data;
+            this.next = next;
+        }
+
+        public int data;
+        public Link next;
+    }
+```
+
+
 #### 递归实现
 ```java
     private static Link merge(Link link1,Link link2){
