@@ -16,7 +16,7 @@
 * 树
  * [树](https://zh.wikipedia.org/wiki/%E6%A0%91_(%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84))
  * [二叉树](https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%8F%89%E6%A0%91)
- * [求二叉树的深度](https://github.com/zysidea/AndroidNote/wiki/%E6%B1%82%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E6%B7%B1%E5%BA%A6)
+ * [求二叉树的高度](https://github.com/zysidea/AndroidNote/wiki/%E6%B1%82%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E9%AB%98%E5%BA%A6)
 * 队列
  * [队列](https://zh.wikipedia.org/wiki/%E9%98%9F%E5%88%97)
 * 堆
