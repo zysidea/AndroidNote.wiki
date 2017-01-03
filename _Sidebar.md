@@ -17,7 +17,15 @@
  * [二叉树](https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%8F%89%E6%A0%91)
  * [求二叉树的深度](https://github.com/zysidea/AndroidNote/wiki/%E6%B1%82%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E6%B7%B1%E5%BA%A6)
 * 队列
+ * [队列](https://zh.wikipedia.org/wiki/%E9%98%9F%E5%88%97)
+ * [消息队列](https://zh.wikipedia.org/wiki/%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97)
+* 堆
+ * [堆](https://zh.wikipedia.org/wiki/%E5%A0%86_(%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84))
+* 堆栈
+ * [堆栈](https://zh.wikipedia.org/wiki/%E5%A0%86%E6%A0%88)
 * Hash
+ * [Hash函数/散列函数](https://zh.wikipedia.org/wiki/%E6%95%A3%E5%88%97%E5%87%BD%E6%95%B8)
+ * [Hash表/散列表](https://zh.wikipedia.org/wiki/%E5%93%88%E5%B8%8C%E8%A1%A8)
 * 对比
  * [ArrayList和LinkedList](https://github.com/zysidea/AndroidNote/wiki/LinkedList%E5%92%8CArrayList%E6%AF%94%E8%BE%83)
 
